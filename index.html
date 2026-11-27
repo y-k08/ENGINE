@@ -21,6 +21,9 @@
   <link rel="icon" href="images/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="images/favicon-32x32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
   new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -28,8 +31,6 @@
   'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
   })(window,document,'script','dataLayer','GTM-N454RRQM');</script>
   <!-- End Google Tag Manager -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+JP:wght@400;500;600;700;900&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="images/fv-bg-pc.webp" media="(min-width: 768px)">
   <link rel="preload" as="image" href="images/fv-bg-sp.webp" media="(max-width: 767px)">
@@ -74,7 +75,7 @@
         <a class="cta" href="https://line.me/ti/p/%40960mtbhv">
           <picture class="cta__image">
             <source media="(max-width: 767px)" srcset="images/cta-sp.webp" width="1059" height="270">
-            <img src="images/cta-pc.webp" alt="無料の転職面談を予約する（完全無料・在職中のご利用OK）" width="1115" height="266">
+            <img src="images/cta-pc.webp" alt="無料の転職面談を予約する（完全無料・在職中のご利用OK）" width="1115" height="266" fetchpriority="high" decoding="async">
           </picture>
           <span class="cta__shine" aria-hidden="true"></span>
         </a>
@@ -86,9 +87,10 @@
       <div class="strategy__inner">
         <div class="strategy__intro">
           <h2 class="section-title strategy__title">工場での経験が評価される、<br><em>転職戦略</em>を。</h2>
-          <div class="strategy__photo">
-            <img src="images/strategy-photo.webp" alt="アドバイザーと面談する男性" width="1080" height="672" loading="lazy">
-          </div>
+          <picture class="strategy__photo">
+            <source media="(max-width: 767px)" srcset="images/strategy-photo-sp.webp" width="740" height="460">
+            <img src="images/strategy-photo-pc.webp" alt="アドバイザーと面談する男性" width="1080" height="672" decoding="async" loading="lazy">
+          </picture>
           <div class="strategy__desc">
             <p class="strategy__lead">ENGINEは工場・倉庫での勤務経験のある方に特化した<br class="pc-only">転職エージェント。</p>
             <p class="strategy__note">あなたの経験を活かせる転職戦略をご提案いたします。</p>
@@ -109,7 +111,7 @@
             </ul>
           </div>
           <div class="compare__card compare__card--engine">
-            <h3 class="compare__head"><img class="compare__logo" src="images/logo.webp" alt="ENGINE" width="312" height="110" loading="lazy"></h3>
+            <h3 class="compare__head"><img class="compare__logo" src="images/logo.webp" alt="ENGINE" width="312" height="110" decoding="async" loading="lazy"></h3>
             <div class="compare__concept">
               <p class="compare__concept-title">経験が評価される転職</p>
               <p class="compare__concept-text">製造業を熟知した専門アドバイザーが<br class="pc-only">キャリア戦略を設計</p>
@@ -132,7 +134,7 @@
           <li class="strength__card">
             <picture class="strength__photo">
               <source media="(max-width: 767px)" srcset="images/strength-photo-01-sp.webp" width="700" height="380">
-              <img src="images/strength-photo-01-pc.webp" alt="01 工場の組立ラインで作業する作業着の男性" width="752" height="380" loading="lazy">
+              <img src="images/strength-photo-01-pc.webp" alt="01 工場の組立ラインで作業する作業着の男性" width="752" height="380" decoding="async" loading="lazy">
             </picture>
             <div class="strength__body">
               <h3 class="strength__card-title">工場勤務からの転職に特化</h3>
@@ -142,7 +144,7 @@
           <li class="strength__card">
             <picture class="strength__photo">
               <source media="(max-width: 767px)" srcset="images/strength-photo-02-sp.webp" width="700" height="380">
-              <img src="images/strength-photo-02-pc.webp" alt="02 書類を見ながら給与や働き方の説明を受ける手元" width="752" height="380" loading="lazy">
+              <img src="images/strength-photo-02-pc.webp" alt="02 書類を見ながら給与や働き方の説明を受ける手元" width="752" height="380" decoding="async" loading="lazy">
             </picture>
             <div class="strength__body">
               <h3 class="strength__card-title">年収・働き方までわかる求人提案</h3>
@@ -152,7 +154,7 @@
           <li class="strength__card">
             <picture class="strength__photo">
               <source media="(max-width: 767px)" srcset="images/strength-photo-03-sp.webp" width="700" height="380">
-              <img src="images/strength-photo-03-pc.webp" alt="03 面接の練習をするスーツ姿の男性" width="752" height="380" loading="lazy">
+              <img src="images/strength-photo-03-pc.webp" alt="03 面接の練習をするスーツ姿の男性" width="752" height="380" decoding="async" loading="lazy">
             </picture>
             <div class="strength__body">
               <h3 class="strength__card-title">企業ごとの選考対策と、<br>入社までのサポート</h3>
@@ -171,7 +173,7 @@
           <li class="career__card">
             <picture class="career__photo">
               <source media="(max-width: 767px)" srcset="images/case-photo-01-sp.webp" width="700" height="400">
-              <img src="images/case-photo-01-pc.webp" alt="産業機器メーカーの法人営業として製造現場で設備を説明する姿" width="752" height="400" loading="lazy">
+              <img src="images/case-photo-01-pc.webp" alt="産業機器メーカーの法人営業として製造現場で設備を説明する姿" width="752" height="400" decoding="async" loading="lazy">
             </picture>
             <div class="career__head">
               <p class="career__case-no">CASE 01</p>
@@ -218,7 +220,7 @@
           <li class="career__card">
             <picture class="career__photo">
               <source media="(max-width: 767px)" srcset="images/case-photo-02-sp.webp" width="700" height="400">
-              <img src="images/case-photo-02-pc.webp" alt="日中の建設現場で施工管理アシスタントとして働く姿" width="752" height="400" loading="lazy">
+              <img src="images/case-photo-02-pc.webp" alt="日中の建設現場で施工管理アシスタントとして働く姿" width="752" height="400" decoding="async" loading="lazy">
             </picture>
             <div class="career__head">
               <p class="career__case-no">CASE 02</p>
@@ -262,7 +264,7 @@
           <li class="career__card">
             <picture class="career__photo">
               <source media="(max-width: 767px)" srcset="images/case-photo-03-sp.webp" width="700" height="400">
-              <img src="images/case-photo-03-pc.webp" alt="EC企業のオフィスで出荷データを見ながら打合せする姿" width="752" height="400" loading="lazy">
+              <img src="images/case-photo-03-pc.webp" alt="EC企業のオフィスで出荷データを見ながら打合せする姿" width="752" height="400" decoding="async" loading="lazy">
             </picture>
             <div class="career__head">
               <p class="career__case-no">CASE 03</p>
@@ -315,7 +317,7 @@
       <a class="cta" href="https://line.me/ti/p/%40960mtbhv">
         <picture class="cta__image">
           <source media="(max-width: 767px)" srcset="images/cta-sp.webp" width="1059" height="270">
-          <img src="images/cta-pc.webp" alt="無料の転職面談を予約する（完全無料・在職中のご利用OK）" width="1115" height="266">
+          <img src="images/cta-pc.webp" alt="無料の転職面談を予約する（完全無料・在職中のご利用OK）" width="1115" height="266" decoding="async">
         </picture>
         <span class="cta__shine" aria-hidden="true"></span>
       </a>
@@ -329,7 +331,7 @@
           <li class="advisor__card">
             <picture class="advisor__photo">
               <source media="(max-width: 767px)" srcset="images/advisor-01-sp.webp" width="700" height="500">
-              <img src="images/advisor-01-pc.webp" alt="キャリアアドバイザー 藤原浩之介" width="1164" height="760" loading="lazy">
+              <img src="images/advisor-01-pc.webp" alt="キャリアアドバイザー 藤原浩之介" width="1164" height="760" decoding="async" loading="lazy">
             </picture>
             <p class="advisor__role">CAREER ADVISOR</p>
             <div class="advisor__meta">
@@ -340,7 +342,7 @@
           <li class="advisor__card">
             <picture class="advisor__photo">
               <source media="(max-width: 767px)" srcset="images/advisor-02-sp.webp" width="700" height="500">
-              <img src="images/advisor-02-pc.webp" alt="キャリアアドバイザー 福永亜希" width="1164" height="760" loading="lazy">
+              <img src="images/advisor-02-pc.webp" alt="キャリアアドバイザー 福永亜希" width="1164" height="760" decoding="async" loading="lazy">
             </picture>
             <p class="advisor__role">CAREER ADVISOR</p>
             <div class="advisor__meta">
@@ -361,7 +363,7 @@
             <p class="flow__lead">自己分析からキャリア戦略、求人紹介・選考対策まで。</p>
             <picture class="flow__photo">
               <source media="(max-width: 767px)" srcset="images/flow-photo-sp.webp" width="700" height="400">
-              <img src="images/flow-photo-pc.webp" alt="スマホで面談を予約する手元" width="880" height="560" loading="lazy">
+              <img src="images/flow-photo-pc.webp" alt="スマホで面談を予約する手元" width="880" height="560" decoding="async" loading="lazy">
             </picture>
           </div>
           <ol class="flow__steps">
@@ -444,7 +446,7 @@
       <a class="cta" href="https://line.me/ti/p/%40960mtbhv">
         <picture class="cta__image">
           <source media="(max-width: 767px)" srcset="images/cta-sp.webp" width="1059" height="270">
-          <img src="images/cta-pc.webp" alt="無料の転職面談を予約する（完全無料・在職中のご利用OK）" width="1115" height="266">
+          <img src="images/cta-pc.webp" alt="無料の転職面談を予約する（完全無料・在職中のご利用OK）" width="1115" height="266" decoding="async">
         </picture>
         <span class="cta__shine" aria-hidden="true"></span>
       </a>

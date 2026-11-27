@@ -1,4 +1,3 @@
-/* ===== Variables ===== */
 :root {
   --color-white: #FFFFFF;
   --color-navy: #0D3861;
@@ -17,7 +16,7 @@
   --font-ja: "Noto Sans JP", sans-serif;
   --font-en: "Bebas Neue", sans-serif;
 
-  /* デザイン上の1px。サイズは calc(Figmaの値 * var(--u)) で指定し、画面幅に比例させる */
+
   --u: 1px;
 }
 
@@ -33,7 +32,6 @@
   }
 }
 
-/* ===== Base ===== */
 *,
 *::before,
 *::after {
@@ -96,7 +94,6 @@ em {
   }
 }
 
-/* ===== Header ===== */
 .header {
   background: var(--color-navy);
 }
@@ -188,7 +185,6 @@ em {
   }
 }
 
-/* ===== CTA Button ===== */
 .cta {
   position: relative;
   display: block;
@@ -197,7 +193,6 @@ em {
   animation: cta-float 2.4s ease-in-out infinite;
 }
 
-/* 画像は影の分だけレイアウト枠より大きいため、はみ出し分をずらして配置 */
 .cta__image {
   position: absolute;
   top: calc(-7.3 * var(--u));
@@ -211,7 +206,6 @@ em {
   height: 100%;
 }
 
-/* 光の帯をボタン本体（フキダシを除く）の範囲に切り抜く */
 .cta__shine {
   position: absolute;
   top: calc(48.695 * var(--u));
@@ -288,8 +282,6 @@ em {
   }
 }
 
-/* ===== Section Heading ===== */
-/* Figmaのフォント（Bebas Neue Bold）とWebフォントのベースライン位置の差を line-height で吸収 */
 .section-watermark {
   position: absolute;
   font-family: var(--font-en);
@@ -324,7 +316,6 @@ em {
   }
 }
 
-/* ===== FV ===== */
 .fv {
   position: relative;
   height: calc(760 * var(--u));
@@ -361,7 +352,7 @@ em {
   z-index: 1;
   width: calc(1200 * var(--u));
   margin: 0 auto;
-  padding-top: calc((82 + 24.8) * var(--u));
+  padding-top: calc(106.8 * var(--u));
 }
 
 .fv__title {
@@ -385,7 +376,6 @@ em {
   text-shadow: 0 0 calc(25.9 * var(--u)) color-mix(in srgb, var(--color-navy) 60%, transparent);
 }
 
-/* Figmaの斜体変形（傾き10.42°・高さ98.35%）を再現。変形で行が縮む分と左へずれる分を margin で補正 */
 .fv__title-line {
   display: block;
   margin: 0 0 -0.0201em 0.1103em;
@@ -404,7 +394,6 @@ em {
   white-space: nowrap;
 }
 
-/* Figmaは末尾の文字の後ろに字間を付けないため、その分を打ち消す */
 .fv__sub-text {
   margin-right: -0.06em;
   letter-spacing: 0.06em;
@@ -433,7 +422,6 @@ em {
   letter-spacing: 0.03em;
 }
 
-/* Figmaではチップが枠より上下にはみ出して切り取られ、角丸が小さく見える。同じ切り取りで再現 */
 .fv__services {
   display: flex;
   align-items: center;
@@ -486,7 +474,7 @@ em {
 
   .fv__inner {
     width: auto;
-    padding: calc((193 + 16) * var(--u)) calc(20 * var(--u)) 0;
+    padding: calc(209 * var(--u)) calc(20 * var(--u)) 0;
   }
 
   .fv__title-lead {
@@ -547,7 +535,6 @@ em {
   }
 }
 
-/* ===== Strategy ===== */
 .strategy {
   position: relative;
   overflow: hidden;
@@ -585,6 +572,7 @@ em {
 
 .strategy__photo {
   position: relative;
+  display: block;
   grid-area: photo;
   width: calc(540 * var(--u));
   height: calc(335.68 * var(--u));
@@ -626,7 +614,7 @@ em {
 
 @media (max-width: 767px) {
   .strategy {
-    padding: calc((64 + 10) * var(--u)) calc(20 * var(--u)) calc(64 * var(--u));
+    padding: calc(74 * var(--u)) calc(20 * var(--u)) calc(64 * var(--u));
   }
 
   .strategy__watermark {
@@ -673,8 +661,6 @@ em {
   }
 }
 
-/* ----- Compare ----- */
-/* Figmaでは枠外がクリップされ、ENGINEカードの影は枠内（左側）だけに出る */
 .compare {
   display: flex;
   align-items: flex-start;
@@ -725,7 +711,6 @@ em {
   background: var(--icon-x, 0) var(--icon-y) / var(--icon-size) auto no-repeat;
 }
 
-/* General */
 .compare__card--general {
   --divider: var(--color-border);
   --icon-width: calc(12 * var(--u));
@@ -787,7 +772,6 @@ em {
   height: calc(89 * var(--u));
 }
 
-/* ENGINE */
 .compare__card--engine {
   --divider: color-mix(in srgb, var(--color-white) 14%, transparent);
 
@@ -800,7 +784,6 @@ em {
   color: var(--color-white);
 }
 
-/* Figmaのオートレイアウト（間隔 -3px）を再現 */
 .compare__card--engine .compare__concept,
 .compare__card--engine .compare__points,
 .compare__card--engine .compare__point + .compare__point {
@@ -861,7 +844,6 @@ em {
   background-image: url("../images/icon-check.svg");
 }
 
-/* チェックアイコンの大きさと位置は Figma 上で行ごとに異なるため、行単位で指定 */
 .compare__card--engine .compare__point:nth-child(1) {
   --icon-width: calc(20 * var(--u));
   --icon-height: calc(54 * var(--u));
@@ -907,7 +889,7 @@ em {
     align-items: flex-start;
   }
 
-  /* General */
+
   .compare__card--general {
     align-self: flex-start;
     width: calc(154 * var(--u));
@@ -950,7 +932,7 @@ em {
     height: calc(78 * var(--u));
   }
 
-  /* ENGINE */
+
   .compare__card--engine {
     flex: 1;
     width: auto;
@@ -1011,7 +993,6 @@ em {
   }
 }
 
-/* ===== Strength ===== */
 .strength {
   position: relative;
   overflow: hidden;
@@ -1090,7 +1071,7 @@ em {
 
 @media (max-width: 767px) {
   .strength {
-    padding: calc((64 + 10) * var(--u)) calc(20 * var(--u)) calc(64 * var(--u));
+    padding: calc(74 * var(--u)) calc(20 * var(--u)) calc(64 * var(--u));
   }
 
   .strength__watermark {
@@ -1121,7 +1102,6 @@ em {
   }
 }
 
-/* ===== Career Case ===== */
 .career {
   position: relative;
   overflow: hidden;
@@ -1480,7 +1460,7 @@ em {
 
 @media (max-width: 767px) {
   .career {
-    padding: calc((64 + 10) * var(--u)) calc(20 * var(--u)) calc(64 * var(--u));
+    padding: calc(74 * var(--u)) calc(20 * var(--u)) calc(64 * var(--u));
   }
 
   .career__watermark {
@@ -1511,7 +1491,6 @@ em {
   }
 }
 
-/* ===== CTA Band ===== */
 .cta-band {
   position: relative;
   display: flex;
@@ -1533,7 +1512,6 @@ em {
   }
 }
 
-/* ===== Advisor ===== */
 .advisor {
   position: relative;
   overflow: hidden;
@@ -1632,7 +1610,7 @@ em {
 
 @media (max-width: 767px) {
   .advisor {
-    padding: calc((64 + 10) * var(--u)) calc(20 * var(--u)) calc(64 * var(--u));
+    padding: calc(74 * var(--u)) calc(20 * var(--u)) calc(64 * var(--u));
   }
 
   .advisor__watermark {
@@ -1675,7 +1653,6 @@ em {
   }
 }
 
-/* ===== Flow ===== */
 .flow {
   position: relative;
   overflow: hidden;
@@ -1749,7 +1726,6 @@ em {
   align-items: flex-start;
 }
 
-/* バッジ中央同士を繋ぎ、STEP07の下には出さない */
 .flow__step:not(:last-child)::after {
   content: "";
   position: absolute;
@@ -1839,7 +1815,7 @@ em {
 
 @media (max-width: 767px) {
   .flow {
-    padding: calc((64 + 10) * var(--u)) calc(20 * var(--u)) calc(64 * var(--u));
+    padding: calc(74 * var(--u)) calc(20 * var(--u)) calc(64 * var(--u));
   }
 
   .flow__watermark {
@@ -1886,7 +1862,6 @@ em {
   }
 }
 
-/* ===== CTA Band (final) ===== */
 .cta-band--final {
   background-image: url("../images/cta03-bg-pc.webp");
 }
@@ -1901,7 +1876,6 @@ em {
   }
 }
 
-/* ===== Footer ===== */
 .footer {
   display: flex;
   flex-direction: column;
