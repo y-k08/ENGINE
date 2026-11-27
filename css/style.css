@@ -1916,3 +1916,27 @@ em {
     font-size: calc(11 * var(--u));
   }
 }
+
+.cta-float {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .cta-float {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: calc(16 * var(--u));
+    z-index: 90;
+    display: flex;
+    justify-content: center;
+  }
+
+  .cta-float[hidden] {
+    display: none;
+  }
+
+  body.has-cta-float {
+    padding-bottom: calc(110 * var(--u));
+  }
+}
