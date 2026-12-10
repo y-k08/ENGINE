@@ -467,6 +467,79 @@
       <span class="cta__shine" aria-hidden="true"></span>
     </a>
   </div>
+  <dialog class="survey" aria-label="転職のご希望について">
+    <div class="survey__panel">
+      <button class="survey__close" type="button" aria-label="閉じる">
+        <svg class="survey__close-icon" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M16 2c7.731 0 14 6.269 14 14s-6.269 14-14 14S2 23.731 2 16 8.269 2 16 2Zm4.003 8.59L16 14.586l-3.996-3.996-1.414 1.407L14.586 16l-3.996 3.996 1.407 1.414L16 17.414l3.996 3.996 1.414-1.407L17.414 16l3.996-3.996-1.407-1.414Z"/>
+        </svg>
+      </button>
+      <form class="survey__form" novalidate>
+        <div class="survey__questions">
+          <fieldset class="survey__group">
+            <legend class="survey__question">年代を教えてください</legend>
+            <div class="survey__options survey__options--grid">
+              <label class="survey__option">
+                <input class="survey__input" type="radio" name="age" value="20s-or-under">
+                <span class="survey__choice">20代以下</span>
+              </label>
+              <label class="survey__option">
+                <input class="survey__input" type="radio" name="age" value="30s">
+                <span class="survey__choice">30代</span>
+              </label>
+              <label class="survey__option">
+                <input class="survey__input" type="radio" name="age" value="40s">
+                <span class="survey__choice">40代</span>
+              </label>
+              <label class="survey__option">
+                <input class="survey__input" type="radio" name="age" value="50s-or-over">
+                <span class="survey__choice">50代以上</span>
+              </label>
+            </div>
+          </fieldset>
+          <fieldset class="survey__group survey__group--timing">
+            <legend class="survey__question survey__question--timing">いつ頃の転職を希望していますか？</legend>
+            <p class="survey__note">※1つのみ選択してください</p>
+            <div class="survey__options">
+              <label class="survey__option">
+                <input class="survey__input" type="radio" name="timing" value="asap">
+                <span class="survey__choice survey__choice--pill">できるだけ早く転職したい</span>
+              </label>
+              <label class="survey__option">
+                <input class="survey__input" type="radio" name="timing" value="within-3-months">
+                <span class="survey__choice survey__choice--pill">3ヶ月以内に転職したい</span>
+              </label>
+              <label class="survey__option">
+                <input class="survey__input" type="radio" name="timing" value="within-6-months">
+                <span class="survey__choice survey__choice--pill">半年以内に転職したい</span>
+              </label>
+              <label class="survey__option">
+                <input class="survey__input" type="radio" name="timing" value="if-good-offer">
+                <span class="survey__choice survey__choice--pill">良い求人があれば転職したい</span>
+              </label>
+              <label class="survey__option">
+                <input class="survey__input" type="radio" name="timing" value="gathering-info">
+                <span class="survey__choice survey__choice--pill">まずは情報収集したい</span>
+              </label>
+            </div>
+          </fieldset>
+        </div>
+        <button class="survey__submit" type="submit" disabled>
+          <svg class="survey__line-logo" width="26" height="25" viewBox="0 0 26 25" aria-hidden="true" focusable="false">
+            <path class="survey__line-bubble" d="M26 10.646C26 4.776 20.168 0 13 0S0 4.776 0 10.646c0 5.263 4.625 9.67 10.873 10.504.422.092.999.282 1.145.647.132.332.085.851.043 1.187 0 0-.153.926-.186 1.122-.057.333-.26 1.298 1.126.708 1.388-.59 7.487-4.449 10.214-7.617C25.098 15.111 26 12.996 26 10.646Z"/>
+            <path class="survey__line-text" d="M21.674 14.036h-3.651a.249.249 0 0 1-.249-.25V8.06c0-.139.111-.251.249-.251h3.651c.137 0 .249.113.249.251v.931a.25.25 0 0 1-.249.251h-2.482v.967h2.482c.137 0 .249.113.249.25v.931a.25.25 0 0 1-.249.251h-2.482v.967h2.482c.137 0 .249.113.249.251v.93a.25.25 0 0 1-.249.251ZM8.165 14.036a.25.25 0 0 0 .249-.25v-.931a.25.25 0 0 0-.249-.251H5.683V8.059a.25.25 0 0 0-.249-.251h-.922a.25.25 0 0 0-.249.251v5.727c0 .139.111.25.249.25h3.653ZM10.363 7.81h-.921a.25.25 0 0 0-.249.25v5.726c0 .138.111.25.249.25h.921a.25.25 0 0 0 .249-.25V8.06a.25.25 0 0 0-.249-.25ZM16.64 7.81h-.923a.25.25 0 0 0-.248.25v3.4l-2.596-3.538-.02-.026-.03-.025-.015-.009-.024-.012-.015-.006-.016-.003-.019-.005-.025-.003h-.981a.25.25 0 0 0-.249.25v5.725c0 .138.111.251.249.251h.922a.25.25 0 0 0 .249-.25v-3.4l2.599 3.542a.25.25 0 0 0 .064.063l.068.032.021.005a.272.272 0 0 0 .065.008h.916a.25.25 0 0 0 .249-.25V8.06a.25.25 0 0 0-.249-.25Z"/>
+          </svg>
+          <span class="survey__submit-label">まずはLINE登録から始める</span>
+          <span class="survey__submit-arrow" aria-hidden="true">
+            <svg width="9" height="9" viewBox="0 0 9 9" focusable="false">
+              <path d="M3 2l3 2.5L3 7" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </button>
+      </form>
+    </div>
+  </dialog>
   <script src="js/cta-float.js" defer></script>
+  <script src="js/survey-modal.js" defer></script>
 </body>
 </html>
