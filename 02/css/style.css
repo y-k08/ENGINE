@@ -473,12 +473,13 @@ em {
   background: url("../images/icon-check-fv.svg") center / contain no-repeat;
 }
 
-.fv .cta {
+.fv .cta,
+.cta-band .cta,
+.cta-float .cta {
   display: flex;
   align-items: center;
   width: calc(602 * var(--u));
   height: calc(72.3 * var(--u));
-  margin-top: calc(30.3 * var(--u));
   padding: 0 calc(19.2 * var(--u)) 0 calc(67 * var(--u));
   border-radius: calc(7.378 * var(--u));
   background: linear-gradient(180deg, var(--color-red-light) 0%, var(--color-red-dark) 100%);
@@ -488,6 +489,10 @@ em {
   font-weight: 900;
   line-height: 1;
   letter-spacing: calc(1.59 * var(--u));
+}
+
+.fv .cta {
+  margin-top: calc(30.3 * var(--u));
 }
 
 .fv-cta__logo {
@@ -607,15 +612,20 @@ em {
     height: calc(27 * var(--u));
   }
 
-  .fv .cta {
+  .fv .cta,
+  .cta-band .cta,
+  .cta-float .cta {
     width: calc(350 * var(--u));
     height: calc(49 * var(--u));
-    margin-top: calc(26 * var(--u));
     padding: 0 calc(13 * var(--u)) 0 calc(24 * var(--u));
     border-radius: calc(5 * var(--u));
     box-shadow: calc(3 * var(--u)) calc(3 * var(--u)) 0 var(--color-crimson-shadow);
     font-size: calc(18 * var(--u));
     letter-spacing: calc(1.08 * var(--u));
+  }
+
+  .fv .cta {
+    margin-top: calc(26 * var(--u));
   }
 
   .fv-cta__logo {
